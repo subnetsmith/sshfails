@@ -1,0 +1,24 @@
+Nov  2 02:58:01 web01 CRON[4410]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov  2 03:01:10 web01 sshd[4501]: Invalid user admin from 203.0.113.50 port 40112
+Nov  2 03:01:12 web01 sshd[4501]: Failed password for invalid user admin from 203.0.113.50 port 40112 ssh2
+Nov  2 03:01:15 web01 sshd[4503]: Failed password for root from 203.0.113.50 port 40120 ssh2
+Nov  2 03:01:19 web01 sshd[4503]: message repeated 5 times: [ Failed password for root from 203.0.113.50 port 40120 ssh2]
+Nov  2 03:02:40 web01 sshd[4510]: Failed password for invalid user oracle from 203.0.113.50 port 40188 ssh2
+Nov  2 03:03:02 web01 sshd[4512]: Failed password for invalid user test from 203.0.113.50 port 40201 ssh2
+Nov  2 03:03:30 web01 sshd[4514]: Failed password for invalid user ubuntu from 203.0.113.50 port 40230 ssh2
+Nov  2 03:04:05 web01 sshd[4516]: Failed password for invalid user admin from 203.0.113.50 port 40260 ssh2
+Nov  2 03:04:06 web01 sshd[4516]: Connection closed by invalid user admin 203.0.113.50 port 40260 [preauth]
+Nov  2 03:09:55 web01 sshd[4530]: Failed password for root from 203.0.113.50 port 40400 ssh2
+Nov  2 03:10:20 web01 sshd[4540]: Failed password for deploy from 198.51.100.23 port 51000 ssh2
+Nov  2 03:10:41 web01 sshd[4540]: message repeated 4 times: [ Failed password for deploy from 198.51.100.23 port 51000 ssh2]
+Nov  2 03:11:30 web01 sshd[4544]: Failed password for deploy from 198.51.100.23 port 51022 ssh2
+Nov  2 03:12:02 web01 sshd[4544]: message repeated 5 times: [ Failed password for deploy from 198.51.100.23 port 51022 ssh2]
+Nov  2 03:13:48 web01 sshd[4550]: Failed password for deploy from 198.51.100.23 port 51080 ssh2
+Nov  2 03:14:07 web01 sshd[4552]: Accepted password for deploy from 198.51.100.23 port 51090 ssh2
+Nov  2 03:14:07 web01 sshd[4552]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by deploy(uid=0)
+Nov  2 08:30:12 web01 sshd[5101]: Failed password for alice from 192.0.2.10 port 60100 ssh2
+Nov  2 08:30:20 web01 sshd[5101]: Accepted publickey for alice from 192.0.2.10 port 60100 ssh2: ED25519 SHA256:exampleExampleExampleExampleExampleExample00
+Nov  2 09:15:00 web01 sshd-session[5300]: Failed password for root from 203.0.113.77 port 33001 ssh2
+Nov  2 12:40:00 web01 sshd-session[5480]: Failed password for root from 203.0.113.77 port 33950 ssh2
+2026-11-02T17:05:31.402113+00:00 web01 sshd[6120]: Failed password for root from 203.0.113.77 port 34800 ssh2
+2026-11-02T17:05:40.112000+00:00 web01 sshd[6120]: Disconnected from authenticating user root 203.0.113.77 port 34800 [preauth]
