@@ -1,5 +1,7 @@
 # sshfails
 
+[![tests](https://github.com/subnetsmith/sshfails/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/sshfails/actions/workflows/ci.yml)
+
 Reads an SSH server's auth log and tells you who tried to guess passwords, how fast, and whether any of them then got in.
 
 ## Install
