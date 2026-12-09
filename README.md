@@ -6,7 +6,7 @@ Reads an SSH server's auth log and tells you who tried to guess passwords, how f
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.svg">
-  <img alt="Terminal: java -jar sshfails.jar auth.log, with its real output on the included sample" src="docs/demo-light.svg">
+  <img alt="Terminal: java -jar sshfails.jar sample/auth.log, with its real output on the included sample" src="docs/demo-light.svg">
 </picture>
 
 ## Install

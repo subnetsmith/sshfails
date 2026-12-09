@@ -1,23 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="802" height="363" viewBox="0 0 802 363" role="img" aria-label="java -jar sshfails.jar auth.log and its output">
-<rect width="802" height="363" fill="#ffffff"/>
-<rect x="0.5" y="0.5" width="801" height="362" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
-<line x1="0.5" y1="40" x2="801.5" y2="40" stroke="#d0d7de"/>
-<circle cx="24" cy="20" r="5" fill="#d0d7de"/><circle cx="42" cy="20" r="5" fill="#d0d7de"/><circle cx="60" cy="20" r="5" fill="#d0d7de"/>
-<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13">
-<text x="32" y="77" xml:space="preserve"><tspan fill="#1a7f37">$</tspan> <tspan fill="#1f2328" font-weight="700">java -jar sshfails.jar auth.log</tspan></text>
-<text x="32" y="96" fill="#59636e" xml:space="preserve">Read 24 lines, 19 sshd login events (burst = 5 failures in 10 min)</text>
-<text x="32" y="115" fill="#1f2328" xml:space="preserve"></text>
-<text x="32" y="134" fill="#1f2328" xml:space="preserve">LOGIN AFTER FAILURES (check these first)</text>
-<text x="32" y="153" fill="#1f2328" xml:space="preserve">  2026-11-02 03:14:07  198.51.100.23    password login as 'deploy' after 12 failed attempts</text>
-<text x="32" y="172" fill="#1f2328" xml:space="preserve"></text>
-<text x="32" y="191" fill="#1f2328" xml:space="preserve">FAILED LOGINS BY SOURCE</text>
-<text x="32" y="210" fill="#1f2328" xml:space="preserve">  SOURCE           FAILS  USERS  FIRST                LAST                 PEAK</text>
-<text x="32" y="229" fill="#1f2328" xml:space="preserve">  198.51.100.23       12      1  2026-11-02 03:10:20  2026-11-02 03:13:48  12 in 10 min  <tspan fill="#cf222e" font-weight="700">BURST</tspan></text>
-<text x="32" y="248" fill="#1f2328" xml:space="preserve">  203.0.113.50        12      5  2026-11-02 03:01:12  2026-11-02 03:09:55  12 in 10 min  <tspan fill="#cf222e" font-weight="700">BURST</tspan></text>
-<text x="32" y="267" fill="#1f2328" xml:space="preserve">  203.0.113.77         3      1  2026-11-02 09:15:00  2026-11-02 17:05:31  1 in 10 min</text>
-<text x="32" y="286" fill="#1f2328" xml:space="preserve">  192.0.2.10           1      1  2026-11-02 08:30:12  2026-11-02 08:30:12  1 in 10 min</text>
-<text x="32" y="305" fill="#1f2328" xml:space="preserve"></text>
-<text x="32" y="324" fill="#1f2328" xml:space="preserve">TOP USERNAMES TRIED</text>
-<text x="32" y="343" fill="#1f2328" xml:space="preserve">  'deploy' 12, 'root' 10, 'admin' 2, 'alice' 1, 'oracle' 1, 'test' 1, 'ubuntu' 1</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="782" height="361" viewBox="0 0 782 361" role="img" aria-label="user@lab: ~/sshfails">
+<defs><clipPath id="win"><rect width="782" height="361" rx="9"/></clipPath></defs>
+<g clip-path="url(#win)">
+<rect width="782" height="361" fill="#ffffff"/>
+<rect width="782" height="36" fill="#ebebeb"/><line x1="0" y1="36.5" x2="782" y2="36.5" stroke="#d6d6d6"/>
+<text x="391.0" y="23" text-anchor="middle" fill="#2e3436" font-family="Ubuntu, Cantarell, 'Segoe UI', sans-serif" font-size="13" font-weight="700">user@lab: ~/sshfails</text>
+<circle cx="704" cy="18" r="9" fill="#d8d8d8"/><line x1="700" y1="18" x2="708" y2="18" stroke="#2e3436" stroke-width="1.4"/><circle cx="732" cy="18" r="9" fill="#d8d8d8"/><rect x="728" y="14" width="8" height="8" fill="none" stroke="#2e3436" stroke-width="1.3"/><circle cx="760" cy="18" r="9" fill="#e95420"/><path d="M756.5 14.5 L763.5 21.5 M763.5 14.5 L756.5 21.5" stroke="#ffffff" stroke-width="1.5"/>
+<g font-family="'Ubuntu Mono', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, Consolas, monospace" font-size="13">
+<text x="22" y="72" xml:space="preserve"><tspan fill="#26a269" font-weight="700">user@lab</tspan><tspan fill="#171421">:</tspan><tspan fill="#12488b" font-weight="700">~/sshfails</tspan><tspan fill="#171421">$ </tspan><tspan fill="#171421">java -jar sshfails.jar sample/auth.log</tspan></text>
+<text x="22" y="91" xml:space="preserve"><tspan fill="#5e5c64">Read 24 lines, 19 sshd login events (burst = 5 failures in 10 min)</tspan></text>
+<text x="22" y="110" xml:space="preserve"></text>
+<text x="22" y="129" xml:space="preserve"><tspan fill="#171421">LOGIN AFTER FAILURES (check these first)</tspan></text>
+<text x="22" y="148" xml:space="preserve"><tspan fill="#171421">  2026-11-02 03:14:07  198.51.100.23    password login as 'deploy' after 12 failed attempts</tspan></text>
+<text x="22" y="167" xml:space="preserve"></text>
+<text x="22" y="186" xml:space="preserve"><tspan fill="#171421">FAILED LOGINS BY SOURCE</tspan></text>
+<text x="22" y="205" xml:space="preserve"><tspan fill="#171421">  SOURCE           FAILS  USERS  FIRST                LAST                 PEAK</tspan></text>
+<text x="22" y="224" xml:space="preserve"><tspan fill="#171421">  198.51.100.23       12      1  2026-11-02 03:10:20  2026-11-02 03:13:48  12 in 10 min  </tspan><tspan fill="#c01c28" font-weight="700">BURST</tspan></text>
+<text x="22" y="243" xml:space="preserve"><tspan fill="#171421">  203.0.113.50        12      5  2026-11-02 03:01:12  2026-11-02 03:09:55  12 in 10 min  </tspan><tspan fill="#c01c28" font-weight="700">BURST</tspan></text>
+<text x="22" y="262" xml:space="preserve"><tspan fill="#171421">  203.0.113.77         3      1  2026-11-02 09:15:00  2026-11-02 17:05:31  1 in 10 min</tspan></text>
+<text x="22" y="281" xml:space="preserve"><tspan fill="#171421">  192.0.2.10           1      1  2026-11-02 08:30:12  2026-11-02 08:30:12  1 in 10 min</tspan></text>
+<text x="22" y="300" xml:space="preserve"></text>
+<text x="22" y="319" xml:space="preserve"><tspan fill="#171421">TOP USERNAMES TRIED</tspan></text>
+<text x="22" y="338" xml:space="preserve"><tspan fill="#171421">  'deploy' 12, 'root' 10, 'admin' 2, 'alice' 1, 'oracle' 1, 'test' 1, 'ubuntu' 1</tspan></text>
 </g>
+</g>
+<rect x="0.5" y="0.5" width="781" height="360" rx="9" fill="none" stroke="#c8c8c8"/>
 </svg>
